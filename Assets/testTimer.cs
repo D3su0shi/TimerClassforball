@@ -2,25 +2,26 @@ using UnityEngine;
 
 public class TestTimer : MonoBehaviour
 {
-    Timer timer;
-    float startTimer;
+    //Timer timer;
+    //float startTimer;
     void Start()
     {
-        timer = gameObject.AddComponent<Timer>();
-        timer.Duration = 5;
+       /* timer = gameObject.AddComponent<Timer>();
+        timer.Duration = 3f;
         timer.Run();
-        startTimer = Time.time;
+        startTimer = Time.time;*/
     }
 
     void Update()
     {
-        if (timer.Finished)
+        /*if (timer.Finished)
         {
             float elapsedTime = Time.time - startTimer;
-            Debug.Log("Time ran for " + elapsedTime + " Seconds");
+            Debug.Log("The 3-second timer finished! Actual time ran for " + elapsedTime + " seconds.");
+           // Debug.Log("Time ran for " + elapsedTime + " Seconds");
             startTimer = Time.time;
             timer.Run();
-        }
+        }*/
     }
 
 

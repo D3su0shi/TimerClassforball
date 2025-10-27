@@ -36,10 +36,9 @@ public class Timer : MonoBehaviour
 
             if (elapsedTime >= timerDuration && timerDuration > 0.0f)
             {
-                elapsedTime = timerDuration; 
-                isFinishedFlag = true;    
-                stop();                  
-                Debug.Log("Timer finished!");
+                elapsedTime = timerDuration;
+                isFinishedFlag = true;
+                stop();
             }
         }
     }
@@ -63,10 +62,9 @@ public class Timer : MonoBehaviour
     public void stop()
     {
         isRunning = false;
-        Debug.Log("Timer stopped/paused.");
     }
 
-    public void reset()
+    public void ResetTimer()
     {
         elapsedTime = 0.0f;
         isRunning = false;

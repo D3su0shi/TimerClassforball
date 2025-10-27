@@ -68,7 +68,7 @@ public class Scripts : MonoBehaviour
         }*/
 
     }
-
+    /*
     void OnCollisionEnter2D(Collision2D col)
     {
         collisionCount++;
@@ -88,5 +88,5 @@ public class Scripts : MonoBehaviour
                 Application.Quit();
 #endif
         }
-    }
+    } */
 }
